@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happened - Event Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            background: linear-gradient(180deg, #f5f5f7 0%, #ffffff 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        }
+
+        .app-icon span {
+            font-size: 56px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .tagline {
+            font-size: 21px;
+            color: #86868b;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .features {
+            display: grid;
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .feature {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 16px;
+        }
+
+        .feature h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .feature p {
+            color: #6e6e73;
+            font-size: 16px;
+        }
+
+        .cta {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .app-store-badge {
+            display: inline-block;
+            height: 54px;
+            transition: transform 0.2s;
+        }
+
+        .app-store-badge:hover {
+            transform: scale(1.05);
+        }
+
+        .app-store-badge img {
+            height: 100%;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid #e5e5e7;
+        }
+
+        footer p {
+            color: #86868b;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .tagline {
+                font-size: 18px;
+            }
+
+            .app-icon {
+                width: 100px;
+                height: 100px;
+                border-radius: 24px;
+            }
+
+            .app-icon span {
+                font-size: 48px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">
+                <span>📝</span>
+            </div>
+            <h1>Happened</h1>
+            <p class="tagline">Track any event with one tap. Analyze frequency, patterns, and trends effortlessly.</p>
+        </header>
+
+        <section class="features">
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>One-Tap Recording</h3>
+                <p>Log events instantly with a single tap. Use widgets for even faster access right from your home screen.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <h3>Smart Analytics</h3>
+                <p>Visualize your data with intuitive charts. Discover patterns in frequency, intervals, and timing of your events.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <h3>Custom Events</h3>
+                <p>Create personalized projects for anything you want to track - habits, health metrics, activities, or any recurring event.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">☁️</div>
+                <h3>iCloud Sync</h3>
+                <p>Your data stays synchronized across all your devices automatically with iCloud.</p>
+            </div>
+        </section>
+
+        <!--
+        <section class="cta">
+            <a href="https://apps.apple.com/app/idXXXXXXXXX" class="app-store-badge">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+            </a>
+        </section>
+        -->
+
+        <footer>
+            <div class="footer-links">
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <p>Made by <a href="https://github.com/CatsJuice" target="_blank">CatsJuice</a></p>
+            <p>&copy; 2026 CatsJuice. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
